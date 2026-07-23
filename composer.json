@@ -1,0 +1,41 @@
+{
+    "name": "respinar/contao-testimonials",
+    "description": "Testimonials Bundle for Contao",
+    "keywords": ["contao", "testimonials", "bundle"],
+    "type": "contao-bundle",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Hamid Peywasti",
+            "email": "hamid@respinar.com",
+            "homepage": "https://respinar.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/respinar/contao-testimonials/issues",
+        "source": "https://github.com/respinar/contao-testimonials"
+    },
+    "require": {
+        "php": "^8.3",
+        "contao/core-bundle":"^5.7"
+    },
+    "require-dev": {
+        "contao/manager-plugin": "^2.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "Respinar\\TestimonialsBundle\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+             "contao-components/installer": true,
+            "contao/manager-plugin": true,
+            "php-http/discovery": false
+        }
+    },
+    "extra": {
+        "contao-manager-plugin": "Respinar\\TestimonialsBundle\\ContaoManager\\Plugin"
+    }
+}
