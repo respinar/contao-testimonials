@@ -18,7 +18,8 @@
     },
     "require": {
         "php": "^8.3",
-        "contao/core-bundle":"^5.7"
+        "contao/core-bundle":"^5.7",
+        "respinar/contao-projects": "self.version"
     },
     "require-dev": {
         "contao/manager-plugin": "^2.12"
@@ -26,13 +27,21 @@
     "autoload": {
         "psr-4": {
             "Respinar\\TestimonialsBundle\\": "src/"
-        }
+        },
+        "classmap": [
+            "contao/"
+        ],
+        "exclude-from-classmap": [
+            "contao/config/",
+            "contao/dca/",
+            "contao/languages/",
+            "contao/templates/"
+        ]
     },
     "config": {
         "allow-plugins": {
-             "contao-components/installer": true,
-            "contao/manager-plugin": true,
-            "php-http/discovery": false
+            "contao-components/installer": false,
+            "contao/manager-plugin": false
         }
     },
     "extra": {
